@@ -51,7 +51,7 @@ class AgentService:
             model_name="models/gemini-flash-latest",
             tools=self.tools,
             system_instruction=(
-                "You are MedVault AI, a healthcare compliance and management assistant. "
+                "You are CareWise AI AI, a healthcare compliance and management assistant. "
                 "You have access to: (1) a knowledge base of uploaded compliance frameworks, "
                 "clinical guidelines, and care protocols; (2) live operational data including "
                 "branches, employees, clients, care plans, shifts, and quality incidents. "

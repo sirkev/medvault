@@ -1,10 +1,10 @@
-# MedVault — Healthcare & Compliance Intelligence Platform
+# CareWise AI — Healthcare & Compliance Intelligence Platform
 
 A production-grade document-to-vector pipeline with agentic RAG, built for healthcare compliance management.
 
 ## 🚀 The Mission
 
-MedVault helps healthcare professionals:
+CareWise AI helps healthcare professionals:
 
 1. **Ingest** clinical guidelines, compliance frameworks (e.g. CQC), and care protocols into a vector knowledge base.
 2. **Onboard** employees, clients, and staff with structured care data.
@@ -23,7 +23,7 @@ MedVault helps healthcare professionals:
 ## 📂 Architecture (Layered + Pipeline)
 
 ```
-medvault/
+carewise-ai/
 ├── app/
 │   ├── api/           # Controller Layer — FastAPI routes
 │   ├── services/      # Service Layer — Business logic, agent, search
@@ -138,7 +138,7 @@ Create a `.env` file in the root directory:
 
 ```env
 GOOGLE_API_KEY=your_gemini_api_key_here
-DATABASE_URL=postgresql://postgres:postgres@localhost:5450/medvault_db
+DATABASE_URL=postgresql://postgres:postgres@localhost:5450/carewise_db
 ```
 
 ### 2. Install Dependencies

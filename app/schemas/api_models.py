@@ -1,5 +1,5 @@
 """
-API Schemas — Request/Response DTOs for all MedVault endpoints.
+API Schemas — Request/Response DTOs for all CareWise AI endpoints.
 """
 
 from pydantic import BaseModel

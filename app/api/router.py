@@ -1,5 +1,5 @@
 """
-MedVault API Router — All endpoints.
+CareWise AI API Router — All endpoints.
 """
 
 from fastapi import APIRouter, Depends, HTTPException, UploadFile, File
@@ -64,7 +64,7 @@ def get_pipeline(db: Session = Depends(get_db)) -> PipelineOrchestrator:
 
 @router.get("/stats", response_model=StatsResponse)
 async def get_stats(db: Session = Depends(get_db)):
-    """Get core metrics for the MedVault Dashboard."""
+    """Get core metrics for the CareWise AI Dashboard."""
     try:
         companies = db.exec(select(func.count(Company.id))).one()
         branches = db.exec(select(func.count(Branch.id))).one()
@@ -95,7 +95,7 @@ async def get_stats(db: Session = Depends(get_db)):
 
 @router.post("/chat", response_model=ChatResponse)
 async def chat_with_agent(request: ChatRequest, agent: AgentService = Depends(get_agent_service)):
-    """Interact with MedVault AI agent. Pass session_id to continue a conversation."""
+    """Interact with CareWise AI AI agent. Pass session_id to continue a conversation."""
     try:
         response_text, session_id = await agent.chat(
             request.message,

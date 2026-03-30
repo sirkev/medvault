@@ -182,7 +182,7 @@ async def seed_data():
             session.add(inc)
 
         session.commit()
-        print("Successfully seeded MedVault with RICH CareWise Solutions test data!")
+        print("Successfully seeded CareWise AI with RICH CareWise Solutions test data!")
 
 if __name__ == "__main__":
     asyncio.run(seed_data())

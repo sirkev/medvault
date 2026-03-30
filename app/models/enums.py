@@ -1,5 +1,5 @@
 """
-Enumerations shared across MedVault models.
+Enumerations shared across CareWise AI models.
 """
 
 from enum import Enum

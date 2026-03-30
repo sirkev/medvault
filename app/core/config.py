@@ -2,8 +2,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    PROJECT_NAME: str = "MedVault"
-    DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5450/medvault_db"
+    PROJECT_NAME: str = "CareWise AI"
+    DATABASE_URL: str = "postgresql://postgres:postgres@localhost:5450/carewise_db"
     GOOGLE_API_KEY: str = ""
 
     # Embedding configuration

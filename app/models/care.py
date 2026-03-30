@@ -1,7 +1,7 @@
 """
 Care Models — Imported from curriculo-rag-agent.
 Provides the operational healthcare data (companies, branches, employees, etc.)
-that the MedVault agent cross-references with compliance framework documents.
+that the CareWise AI agent cross-references with compliance framework documents.
 """
 
 from typing import Optional, List

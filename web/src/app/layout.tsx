@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MedVault — Healthcare Compliance Intelligence",
+  title: "CareWise AI — Healthcare Compliance Intelligence",
   description: "Document-to-Vector Pipeline with Agentic RAG for Healthcare Compliance",
 };
 

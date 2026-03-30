@@ -12,7 +12,7 @@ setup_logging()
 logger = get_logger(__name__)
 
 app = FastAPI(
-    title="MedVault API",
+    title="CareWise AI API",
     description="Healthcare & Compliance Intelligence Platform — Document-to-Vector Pipeline with Agentic RAG",
     version="0.1.0"
 )
@@ -69,11 +69,11 @@ app.include_router(api_router, prefix="/api/v1")
 @app.get("/")
 async def root():
     return {
-        "message": "Welcome to the MedVault API. Visit /docs for the interactive API documentation.",
+        "message": "Welcome to the CareWise AI API. Visit /docs for the interactive API documentation.",
         "version": "0.1.0"
     }
 
 
 @app.get("/health")
 async def health_check():
-    return {"status": "healthy", "service": "medvault"}
+    return {"status": "healthy", "service": "carewise-ai"}

@@ -1,5 +1,5 @@
 """
-Pipeline Models — New for MedVault.
+Pipeline Models — New for CareWise AI.
 Tracks pipeline execution runs and retrieval validation results.
 """
 

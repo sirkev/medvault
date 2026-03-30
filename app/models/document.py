@@ -1,5 +1,5 @@
 """
-Document Models — New for MedVault.
+Document Models — New for CareWise AI.
 Tracks document sources, structural elements, citations, metadata, and dedup hashes.
 """
 

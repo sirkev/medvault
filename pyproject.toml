@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "medvault"
+name = "carewise-ai"
 version = "0.1.0"
 description = "Healthcare & Compliance Intelligence Platform — Document-to-Vector Pipeline with Agentic RAG"
 authors = ["Kevin <kev@example.com>"]

@@ -1,5 +1,5 @@
 """
-Chunk Model — New for MedVault.
+Chunk Model — New for CareWise AI.
 Stores text chunks with pgvector embeddings and linked-list navigation.
 """
 

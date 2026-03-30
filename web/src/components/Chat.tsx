@@ -56,7 +56,7 @@ export default function Chat() {
             <HeartPulse className="text-primary" size={24} />
           </div>
           <div>
-            <h2 className="font-bold text-lg">MedVault AI</h2>
+            <h2 className="font-bold text-lg">CareWise AI AI</h2>
             <p className="text-xs text-secondary">Compliance & Care Intelligence</p>
           </div>
         </div>

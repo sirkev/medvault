@@ -34,7 +34,7 @@ export default function Home() {
             <HeartPulse className="text-white" size={24} />
           </div>
           <div>
-            <h1 className="font-black text-xl tracking-tight">MedVault</h1>
+            <h1 className="font-black text-xl tracking-tight">CareWise AI</h1>
             <p className="text-[10px] text-primary font-bold uppercase tracking-[0.2em]">Compliance AI</p>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function Home() {
         {/* Top Navbar */}
         <header className={`h-20 border-b ${isDark ? 'border-white/5 bg-[#0A0C10]/80' : 'border-gray-200 bg-white/80'} backdrop-blur-xl flex items-center justify-between px-10 z-10 transition-colors duration-300`}>
           <div className="flex items-center gap-2 text-sm text-secondary">
-            <span>MedVault</span>
+            <span>CareWise AI</span>
             <ChevronRight size={14} />
             <span className={`${isDark ? 'text-white' : 'text-gray-900'} font-medium capitalize`}>{activeView}</span>
           </div>
@@ -130,7 +130,7 @@ export default function Home() {
             )}
             
             <footer className="text-center py-8 text-[10px] text-secondary/20 font-medium uppercase tracking-[0.2em] mt-auto">
-              MedVault Healthcare Compliance Intelligence &copy; 2026
+              CareWise AI Healthcare Compliance Intelligence &copy; 2026
             </footer>
           </div>
         </div>
