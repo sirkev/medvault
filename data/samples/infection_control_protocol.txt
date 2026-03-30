@@ -1,0 +1,32 @@
+INFECTION PREVENTION AND CONTROL PROTOCOL
+Standard Operating Procedure - Outbreak Management
+
+1. PURPOSE
+This protocol standardizes the procedures for managing and preventing the spread of infectious diseases (including COVID-19, Norovirus, Influenza) within care settings.
+
+2. STANDARD PRECAUTIONS
+- Hand Hygiene: Must be performed before and after direct patient contact, after removing gloves, and after handling potentially infectious materials. Use alcohol-based hand rub or soap and water.
+- Personal Protective Equipment (PPE): Gloves, aprons, fluid-repellent surgical masks (FRSM), and eye protection must be worn based on risk assessment.
+- Respiratory Hygiene: Implement "Catch it, Bin it, Kill it" measures.
+- Environmental Cleaning: Regular decontamination using chlorine-based agents (1,000 ppm available chlorine) for high-touch surfaces.
+
+3. OUTBREAK MANAGEMENT PROCEDURE
+Definition: Two or more linked cases of the same infectious disease within a 14-day period.
+
+Step 1: Immediate Isolation
+Isolate symptomatic individuals in their rooms. Provide in-room dining and dedicated equipment.
+
+Step 2: Notification
+Notify the local Health Protection Team (HPT) and the Care Quality Commission (CQC) within 24 hours of suspecting an outbreak.
+
+Step 3: Enhanced PPE
+Implement droplet and contact precautions. FRSM, gloves, aprons, and eye protection are mandatory for all staff entering the isolation zone.
+
+Step 4: Restricting Movement
+Suspend non-essential visits. Restrict staff movement between affected and unaffected zones (cohorting).
+
+Step 5: Testing
+Perform diagnostic testing as advised by the HPT (e.g., PCR, Rapid Antigen).
+
+4. STAFF TRAINING
+All staff must undergo mandatory annual Infection Prevention and Control (IPC) training, including proper donning and doffing sequences for PPE.

@@ -1,0 +1,160 @@
+CQC FUNDAMENTAL STANDARDS - HEALTH AND SOCIAL CARE ACT 2008 (REGULATED ACTIVITIES) REGULATIONS 2014
+
+OVERVIEW
+
+The Care Quality Commission (CQC) is the independent regulator of health and social care in England. All registered care providers must comply with the Fundamental Standards - the standards below which care must never fall.
+
+The CQC inspects services against five Key Lines of Enquiry (KLOE):
+1. Safe - Are people protected from abuse and avoidable harm?
+2. Effective - Does the care, treatment, and support achieve good outcomes?
+3. Caring - Does the staff treat people with compassion, kindness, dignity, and respect?
+4. Responsive - Are services organised so that they meet people's needs?
+5. Well-led - Does the leadership, management, and governance ensure high-quality care?
+
+REGULATION 9: PERSON-CENTRED CARE
+
+Care and treatment must be appropriate, meet the service user's needs, and reflect their preferences. Providers must carry out an assessment of needs and preferences, design care to meet those needs, and obtain consent.
+
+Requirements:
+- Carry out a collaborative assessment of needs
+- Design a care or treatment plan based on assessment
+- Regularly review and update the care plan
+- Ensure care is delivered in line with the plan
+- Involve the individual and their representatives
+
+REGULATION 10: DIGNITY AND RESPECT
+
+Service users must be treated with dignity and respect at all times. This includes respecting their autonomy, privacy, and independence.
+
+Requirements:
+- Ensure privacy during personal care
+- Respect cultural, religious, and personal preferences
+- Communicate in appropriate and respectful ways
+- Support people to be independent where possible
+
+REGULATION 11: NEED FOR CONSENT
+
+Care and treatment must only be provided with consent. Where a person lacks capacity, care must be provided in accordance with the Mental Capacity Act 2005.
+
+Requirements:
+- Obtain valid consent before providing care
+- Record consent decisions
+- Apply the Mental Capacity Act for those lacking capacity
+- Involve relevant professionals in best interest decisions
+
+REGULATION 12: SAFE CARE AND TREATMENT
+
+Care and treatment must be provided in a safe way. Providers must assess risks, do all that is reasonably practicable to mitigate risks, and ensure staff have the qualifications, competence, skills, and experience to deliver safe care.
+
+Requirements:
+- Assess the risks to the health and safety of service users
+- Do all that is reasonably practicable to mitigate any such risks
+- Ensure proper and safe management of medicines
+- Ensure the premises and equipment are safe
+- Prevention and control of infections
+- Ensure staff have appropriate training in safeguarding
+
+KLOE S1 - SAFE: SYSTEMS AND PROCESSES TO PROTECT FROM ABUSE
+
+The service must have systems and processes in place to protect people from abuse and neglect.
+
+Evidence required:
+- Safeguarding policy reviewed within last 12 months
+- Staff safeguarding training records (Level 1 minimum for all, Level 2 for managers)
+- DBS checks completed for all staff
+- Whistleblowing policy accessible to all staff
+- Evidence of safeguarding referrals made when appropriate
+- Supervision records showing safeguarding discussion
+
+KLOE S2 - SAFE: RISK ASSESSMENT
+
+The service must have thorough risk assessments in place for all identified hazards.
+
+Evidence required:
+- Individual risk assessments for each service user
+- Environmental risk assessments for premises
+- Moving and handling risk assessments
+- Medication risk assessments
+- Fire risk assessment
+- Business continuity plan
+
+REGULATION 13: SAFEGUARDING
+
+Service users must be protected from abuse and improper treatment.
+
+Requirements:
+- Systems to prevent abuse
+- Investigating and acting upon allegations of abuse
+- Cooperate with local safeguarding investigations
+- Staff trained in recognising and reporting abuse
+- Use of restraint only when proportionate and in the person's best interest
+
+REGULATION 17: GOOD GOVERNANCE
+
+Providers must have effective governance systems including:
+- Assessing, monitoring, and improving the quality and safety of services
+- Assessing, monitoring, and mitigating risks to health, safety, and welfare
+- Maintaining accurate, complete, and contemporaneous records
+- Seeking and acting on feedback from service users and staff
+- Evaluating and improving practice through audit
+
+REGULATION 18: STAFFING
+
+Sufficient numbers of suitably qualified, competent, skilled, and experienced staff must be deployed. Staff must receive appropriate support, training, professional development, supervision, and appraisal.
+
+Requirements:
+- Safe staffing levels based on dependency assessments
+- Ongoing training programme for all staff
+- Regular supervision (minimum monthly for care staff)
+- Annual appraisals
+- Induction programme for new starters
+
+REGULATION 19: FIT AND PROPER PERSONS EMPLOYED
+
+Recruitment procedures must ensure staff are of good character, have the necessary qualifications, competence, skills, and experience, and are physically and mentally fit.
+
+Requirements:
+- Full employment history
+- Two satisfactory references
+- DBS check
+- Health declaration
+- Proof of right to work
+- Verification of qualifications
+
+COMPLIANCE READINESS CHECKLIST
+
+For a CQC inspection, providers should ensure:
+
+Safe Domain:
+- All safeguarding training is up to date
+- Risk assessments are current and reviewed regularly
+- Medication management follows NICE guidelines
+- Incident reporting system is in place and functional
+- DBS checks are current for all staff
+- Infection control procedures are followed
+
+Effective Domain:
+- Care plans are person-centred and regularly reviewed
+- Staff have appropriate training and supervision
+- Outcomes are measured and recorded
+- Mental Capacity Act is properly applied
+- Nutrition and hydration needs are met
+
+Caring Domain:
+- Dignity and respect are evidenced in care records
+- People are involved in their care planning
+- Privacy is maintained during personal care
+- Compassionate communication is demonstrated
+
+Responsive Domain:
+- Individual needs are assessed and met
+- Complaints procedure is accessible and actioned
+- Activities and engagement are personalised
+- End of life care wishes are recorded and respected
+
+Well-Led Domain:
+- Clear organisational vision and strategy
+- Quality assurance systems are effective
+- Staff feedback is sought and acted upon
+- Partnerships with other agencies are maintained
+- Continuous improvement is demonstrated

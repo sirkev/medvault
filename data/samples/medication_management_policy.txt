@@ -1,0 +1,102 @@
+MEDICATION MANAGEMENT POLICY AND PROCEDURE
+
+Document Type: Clinical Guideline
+Version: 3.1
+Last Reviewed: January 2026
+Next Review Date: January 2027
+Applicable To: All care staff handling medications
+
+1. PURPOSE AND SCOPE
+
+This policy outlines the procedures for the safe management of medicines within CareWise Solutions. It applies to all branches providing domiciliary and residential care services.
+
+All staff involved in medication management must follow this policy to ensure compliance with Regulation 12 of the Health and Social Care Act 2008 (Regulated Activities) Regulations 2014.
+
+2. ROLES AND RESPONSIBILITIES
+
+2.1 Registered Manager
+- Overall responsibility for medication management in their branch
+- Ensure all staff complete medication training before administering medication
+- Conduct monthly medication audits
+- Report medication errors through the incident reporting system
+
+2.2 Senior Carers
+- Administer medication as trained and competent
+- Complete MAR charts accurately at the time of administration
+- Report any discrepancies immediately to the Registered Manager
+- Support junior staff with medication queries
+
+2.3 Care Workers
+- Prompt clients to take their own medication where appropriate
+- Record any medication refusals on the MAR chart
+- Never administer medication unless trained and assessed as competent
+- Report concerns about medication to the Senior Carer on shift
+
+3. MEDICATION ADMINISTRATION PROCEDURE
+
+3.1 Before Administering Medication
+Check the Seven Rights:
+- Right patient
+- Right medication
+- Right dose
+- Right route
+- Right time
+- Right reason
+- Right documentation
+
+3.2 During Administration
+- Wash hands thoroughly before handling medication
+- Check the medication against the MAR chart
+- Ensure the client is in a suitable position to take medication
+- Stay with the client until medication is taken
+- Record immediately on the MAR chart
+
+3.3 After Administration
+- Return all medication to secure storage
+- Monitor for any adverse reactions
+- Report any concerns to senior staff immediately
+
+4. STORAGE REQUIREMENTS
+
+- All medication must be stored in a locked cabinet or trolley
+- Controlled drugs must be stored in a separate locked cupboard within the locked cabinet
+- Medication requiring refrigeration must be stored between 2-8 degrees Celsius
+- Temperature of medication storage areas must be recorded daily
+- Fridge temperatures must be recorded twice daily
+
+5. CONTROLLED DRUGS
+
+Controlled drugs require additional safeguards:
+- Double-signature for administration
+- Running balance maintained in the Controlled Drug Register
+- Weekly stock checks by two staff members
+- Discrepancies reported immediately and investigated
+
+6. MEDICATION ERRORS AND INCIDENTS
+
+All medication errors must be:
+- Reported immediately to the Registered Manager
+- Documented on the incident reporting form
+- Investigated within 24 hours
+- Reported to the local authority safeguarding team if harm has occurred
+- Used as a learning opportunity in team meetings
+
+See Regulation 12 for safe care and treatment requirements.
+See KLOE S1 for safeguarding systems and processes.
+
+7. TRAINING REQUIREMENTS
+
+- All staff must complete medication awareness training during induction
+- Competency assessments must be completed before independent administration
+- Annual refresher training is mandatory
+- Specialist training for controlled drugs, insulin, and covert medication
+- Training records must be maintained and auditable
+
+8. AUDIT AND MONITORING
+
+Monthly medication audits must include:
+- MAR chart accuracy check
+- Stock reconciliation
+- Storage compliance check
+- Controlled drug register review
+- Staff competency review

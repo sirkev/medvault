@@ -1,0 +1,27 @@
+DATA PRIVACY AND INFORMATION GOVERNANCE FRAMEWORK
+Compliance Guidelines for Handling Patient Health Information (PHI)
+
+1. INTRODUCTION
+This framework outlines the necessary safeguards to protect patient health information, aligning with GDPR (UK) and referencing global standards such as HIPAA.
+
+2. CORE PRINCIPLES
+- Lawfulness, Fairness, and Transparency: Data must be processed legally.
+- Purpose Limitation: Data must only be collected for specified, explicit, and legitimate purposes.
+- Data Minimization: Collect only what is strictly necessary.
+- Accuracy: Data must be kept accurate and up to date.
+- Storage Limitation: Do not keep data longer than clinically or legally required.
+- Integrity and Confidentiality: Protect against unauthorized access, loss, or destruction.
+
+3. HANDLING ELECTRONIC RECORDS
+- Access Controls: All systems must require Multi-Factor Authentication (MFA). 
+- Role-Based Access: Staff must only have access to records of patients directly in their care.
+- Encryption: All devices (laptops, phones) used for company business must have full-disk encryption. Data in transit must use TLS 1.2 or higher.
+
+4. HANDLING PHYSICAL RECORDS
+- Must be securely locked in fire-proof cabinets when not in active use.
+- Desks must be cleared of patient documents at the end of every shift ("Clean Desk Policy").
+- Transporting records physically requires manager approval and use of locked security bags.
+
+5. DATA BREACH PROTOCOL
+Any suspected data breach (e.g., lost device, misdirected email containing PHI) must be reported to the Data Protection Officer (DPO) immediately. 
+If the breach risks affecting the rights and freedoms of individuals, the Information Commissioner's Office (ICO) must be notified within 72 hours.
